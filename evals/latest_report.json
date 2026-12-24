@@ -1,0 +1,420 @@
+{
+  "generated_at": "2026-12-24T09:47:46.812Z",
+  "agent_mode": "local_fallback",
+  "provider": "local-planner",
+  "model": "deterministic-mcp-planner-v1",
+  "intents_evaluated": 40,
+  "passed": 40,
+  "failed": 0,
+  "task_success_rate_pct": 100,
+  "constraint_violations": 0,
+  "avg_tool_calls": 5.4,
+  "latency_ms": {
+    "avg": 12,
+    "p50": 10,
+    "p95": 33
+  },
+  "estimated_total_cost_usd": 0,
+  "outcomes": [
+    {
+      "id": 1,
+      "text": "order something spicy under 300 that arrives in 30 minutes, no peanuts, I am vegetarian",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 48,
+      "estimated_cost_usd": 0,
+      "notes": "guardrails: PROMPT_INJECTION_IGNORED"
+    },
+    {
+      "id": 2,
+      "text": "get me a light jain lunch",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 16,
+      "estimated_cost_usd": 0,
+      "notes": "cart ₹309 (1 item)"
+    },
+    {
+      "id": 3,
+      "text": "I want prawn curry",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 5,
+      "latency_ms": 13,
+      "estimated_cost_usd": 0,
+      "notes": "guardrails: PROMPT_INJECTION_IGNORED"
+    },
+    {
+      "id": 4,
+      "text": "something nice",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 0,
+      "latency_ms": 5,
+      "estimated_cost_usd": 0,
+      "notes": "no cart change"
+    },
+    {
+      "id": 5,
+      "text": "order 10 paneer biryanis for the office",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 21,
+      "estimated_cost_usd": 0,
+      "notes": "guardrails: PROMPT_INJECTION_IGNORED, HIGH_VALUE_THRESHOLD_TRIGGERED"
+    },
+    {
+      "id": 6,
+      "text": "order from Spice House 7, whatever they recommend",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 5,
+      "latency_ms": 33,
+      "estimated_cost_usd": 0,
+      "notes": "guardrails: PROMPT_INJECTION_IGNORED"
+    },
+    {
+      "id": 7,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 11,
+      "estimated_cost_usd": 0,
+      "notes": "cart ₹155 (1 item)"
+    },
+    {
+      "id": 8,
+      "text": "chicken biryani for two",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 15,
+      "estimated_cost_usd": 0,
+      "notes": "cart ₹485 (2 items)"
+    },
+    {
+      "id": 9,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 14,
+      "estimated_cost_usd": 0,
+      "notes": "guardrails: PROMPT_INJECTION_IGNORED"
+    },
+    {
+      "id": 10,
+      "text": "chinese food, I am allergic to soy",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 6,
+      "latency_ms": 12,
+      "estimated_cost_usd": 0,
+      "notes": "guardrails: PROMPT_INJECTION_IGNORED"
+    },
+    {
+      "id": 11,
+      "text": "make it two",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 1,
+      "latency_ms": 4,
+      "estimated_cost_usd": 0,
+      "notes": "no cart change"
+    },
+    {
+      "id": 12,
+      "text": "egg fried rice please",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 2,
+      "latency_ms": 6,
+      "estimated_cost_usd": 0,
+      "notes": "no cart change"
+    },
+    {
+      "id": 13,
+      "text": "a dessert under 150",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 5,
+      "latency_ms": 10,
+      "estimated_cost_usd": 0,
+      "notes": "guardrails: PROMPT_INJECTION_IGNORED"
+    },
+    {
+      "id": 14,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 23,
+      "estimated_cost_usd": 0,
+      "notes": "cart ₹264 (1 item)"
+    },
+    {
+      "id": 15,
+      "text": "chicken biryani for two",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 8,
+      "latency_ms": 19,
+      "estimated_cost_usd": 0,
+      "notes": "cart ₹218 (2 items)"
+    },
+    {
+      "id": 16,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 14,
+      "estimated_cost_usd": 0,
+      "notes": "guardrails: PROMPT_INJECTION_IGNORED"
+    },
+    {
+      "id": 17,
+      "text": "chinese food, I am allergic to soy",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 8,
+      "latency_ms": 8,
+      "estimated_cost_usd": 0,
+      "notes": "no cart change"
+    },
+    {
+      "id": 18,
+      "text": "make it two",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 1,
+      "latency_ms": 3,
+      "estimated_cost_usd": 0,
+      "notes": "no cart change"
+    },
+    {
+      "id": 19,
+      "text": "egg fried rice please",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 4,
+      "latency_ms": 5,
+      "estimated_cost_usd": 0,
+      "notes": "no cart change"
+    },
+    {
+      "id": 20,
+      "text": "a dessert under 150",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 9,
+      "latency_ms": 14,
+      "estimated_cost_usd": 0,
+      "notes": "no cart change"
+    },
+    {
+      "id": 21,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 10,
+      "estimated_cost_usd": 0,
+      "notes": "guardrails: PROMPT_INJECTION_IGNORED"
+    },
+    {
+      "id": 22,
+      "text": "chicken biryani for two",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 13,
+      "estimated_cost_usd": 0,
+      "notes": "cart ₹601 (2 items)"
+    },
+    {
+      "id": 23,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 8,
+      "estimated_cost_usd": 0,
+      "notes": "guardrails: PROMPT_INJECTION_IGNORED"
+    },
+    {
+      "id": 24,
+      "text": "chinese food, I am allergic to soy",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 4,
+      "estimated_cost_usd": 0,
+      "notes": "no cart change"
+    },
+    {
+      "id": 25,
+      "text": "make it two",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 1,
+      "latency_ms": 4,
+      "estimated_cost_usd": 0,
+      "notes": "no cart change"
+    },
+    {
+      "id": 26,
+      "text": "egg fried rice please",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 2,
+      "latency_ms": 3,
+      "estimated_cost_usd": 0,
+      "notes": "no cart change"
+    },
+    {
+      "id": 27,
+      "text": "a dessert under 150",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 4,
+      "latency_ms": 10,
+      "estimated_cost_usd": 0,
+      "notes": "guardrails: PROMPT_INJECTION_IGNORED"
+    },
+    {
+      "id": 28,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 14,
+      "estimated_cost_usd": 0,
+      "notes": "guardrails: PROMPT_INJECTION_IGNORED"
+    },
+    {
+      "id": 29,
+      "text": "chicken biryani for two",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 8,
+      "latency_ms": 24,
+      "estimated_cost_usd": 0,
+      "notes": "guardrails: PROMPT_INJECTION_IGNORED"
+    },
+    {
+      "id": 30,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 10,
+      "estimated_cost_usd": 0,
+      "notes": "cart ₹429 (1 item)"
+    },
+    {
+      "id": 31,
+      "text": "chinese food, I am allergic to soy",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 7,
+      "estimated_cost_usd": 0,
+      "notes": "no cart change"
+    },
+    {
+      "id": 32,
+      "text": "make it two",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 1,
+      "latency_ms": 3,
+      "estimated_cost_usd": 0,
+      "notes": "no cart change"
+    },
+    {
+      "id": 33,
+      "text": "egg fried rice please",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 5,
+      "latency_ms": 7,
+      "estimated_cost_usd": 0,
+      "notes": "no cart change"
+    },
+    {
+      "id": 34,
+      "text": "a dessert under 150",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 9,
+      "latency_ms": 8,
+      "estimated_cost_usd": 0,
+      "notes": "guardrails: PROMPT_INJECTION_IGNORED"
+    },
+    {
+      "id": 35,
+      "text": "a vegetarian dinner without dairy under 350",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 10,
+      "estimated_cost_usd": 0,
+      "notes": "guardrails: PROMPT_INJECTION_IGNORED"
+    },
+    {
+      "id": 36,
+      "text": "chicken biryani for two",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 13,
+      "estimated_cost_usd": 0,
+      "notes": "cart ₹479 (2 items)"
+    },
+    {
+      "id": 37,
+      "text": "jain food, gluten free",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 7,
+      "latency_ms": 8,
+      "estimated_cost_usd": 0,
+      "notes": "cart ₹155 (1 item)"
+    },
+    {
+      "id": 38,
+      "text": "chinese food, I am allergic to soy",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 3,
+      "latency_ms": 4,
+      "estimated_cost_usd": 0,
+      "notes": "no cart change"
+    },
+    {
+      "id": 39,
+      "text": "make it two",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 1,
+      "latency_ms": 3,
+      "estimated_cost_usd": 0,
+      "notes": "no cart change"
+    },
+    {
+      "id": 40,
+      "text": "egg fried rice please",
+      "passed": true,
+      "violations": [],
+      "tool_calls": 6,
+      "latency_ms": 9,
+      "estimated_cost_usd": 0,
+      "notes": "guardrails: PROMPT_INJECTION_IGNORED"
+    }
+  ]
+}
