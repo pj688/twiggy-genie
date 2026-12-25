@@ -4,6 +4,11 @@ Order food from any AI assistant over **MCP (Streamable HTTP)** — safely, with
 
 Built for **India AI Open · Round 2 (AI Engineer — Build)**.
 
+- **Live Link:** https://twiggy-genie-r5oa.onrender.com
+- **MCP Endpoint (Streamable HTTP):** https://twiggy-genie-r5oa.onrender.com/mcp
+- **Health Check:** https://twiggy-genie-r5oa.onrender.com/api/health
+- **GitHub Repo:** https://github.com/pj688/twiggy-genie
+
 ## What Was Built
 
 1. **Twiggy Commerce API (`/api/*`)**
@@ -34,7 +39,7 @@ Built for **India AI Open · Round 2 (AI Engineer — Build)**.
 ### Mint a test bearer token (`POST /api/eval/token`)
 
 ```bash
-curl -X POST https://<YOUR_LIVE_URL>/api/eval/token \
+curl -X POST https://twiggy-genie-r5oa.onrender.com/api/eval/token \
   -H "Content-Type: application/json" \
   -d '{
     "diet": "veg",
@@ -60,7 +65,7 @@ Response:
 }
 ```
 
-Use that token as `Authorization: Bearer twg_...` against `https://<YOUR_LIVE_URL>/mcp`.
+Use that token as `Authorization: Bearer twg_...` against `https://twiggy-genie-r5oa.onrender.com/mcp`.
 
 ### Connect Claude Desktop / Cursor / MCP Inspector
 
@@ -70,7 +75,7 @@ Users can also sign up in the web UI (or click **Continue as Demo User**: `demo@
 {
   "mcpServers": {
     "twiggy-genie": {
-      "url": "https://<YOUR_LIVE_URL>/mcp",
+      "url": "https://twiggy-genie-r5oa.onrender.com/mcp",
       "headers": {
         "Authorization": "Bearer twg_YOUR_TOKEN"
       }
@@ -83,7 +88,7 @@ With **MCP Inspector**:
 ```bash
 npx @modelcontextprotocol/inspector
 # Transport: Streamable HTTP
-# URL: https://<YOUR_LIVE_URL>/mcp
+# URL: https://twiggy-genie-r5oa.onrender.com/mcp
 # Header: Authorization: Bearer twg_YOUR_TOKEN
 ```
 
